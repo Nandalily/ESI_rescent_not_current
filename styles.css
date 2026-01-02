@@ -76,7 +76,8 @@ img, picture, video, canvas, svg {
     
     /* Mobile navigation adjustments */
     .navbar {
-        padding: 0 20px;
+        padding: 0 15px;
+        height: auto;
     }
     
     /* Ensure mobile menu is properly styled */
@@ -1169,6 +1170,7 @@ input:focus, textarea:focus, select:focus {
     background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
     animation: shimmer 2s infinite;
 }
+
 
 @keyframes badgeGlow {
     0%, 100% { 
